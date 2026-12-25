@@ -38,7 +38,7 @@ Free and open source (AFL-3.0).
 - PDF user guide in all 10 languages, in [`docs/`](docs/)
 
 ## Requirements
-- PrestaShop 9.0+
+- PrestaShop 9.0+ (tested on 9.2.2)
 - PHP 8.1+
 - Friendly URLs turned on (Shop Parameters > Traffic & SEO)
 
